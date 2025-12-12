@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/EstilosPrimerapellido.css">
+    <title>Practica 3</title>
+</head>
+<body>
+    <h1>Curso de Sostenibilidad y Energías Renovables</h1>
+    <h2>Formulario de Inscripción</h2>
+
+    <form action="" method="post">
+        <fieldset>
+            <legend>Información del Participante</legend>
+            <label for="name">Nombre completo: </label>
+            <input type="text" value="nombre" required maxlength="50"><br>
+            <br>
+            <label for="edad">Edad: </label>
+            <input type="number" value="edad"><br>
+            <br>
+            <label for="fNacimiento">Fecha de nacimiento: </label>
+            <input type="date" value="fecha"><br>
+            <br>
+            <label for="correo">Email: </label>
+            <input type="email" value="correo"><br>
+            <br>
+            <label for="tipoCurso">Tipo de curso: </label>
+            <select>
+                <option value="1">Básico</option>
+                <option value="2">Avanzado</option>
+                <option value="3">Profesional</option>
+            </select>
+            <br>
+        </fieldset>
+        <input type="checkbox" checked>Acepto la política de privacidad.
+
+        <hr>
+
+        <h4>¿Estarías interesado en asistir a un Simposio con el siguiente contenido? <a href="Simposio.html">Pincha aquí</a></h4>
+        <input type="radio" name="opcion"><label for="si">Si</label>
+        <input type="radio" name="opcion"><label for="no">No</label> 
+
+        <hr>
+        <fieldset>
+            <legend>Preferencias del Curso: </legend>
+            <label for="disponibilidad">Puedes asistir entre semana?</label>
+            <input type="radio" name="opcion"><label for="si">Si</label>
+            <input type="radio" name="opcion"><label for="no">No</label> <br>
+            <br>
+            <label for="horario">En que horario?</label>
+            <select name="horario">
+                <optgroup label="Mañana">
+                    <option value="8-10">De 8 a 10 am</option>
+                    <option value="10-13">De 10am a 13 pm</option>
+                </optgroup>
+                <optgroup label="Tarde">
+                    <option value="15-17">De 15 a 17 pm</option>
+                    <option value="17-13">De 18 a 20 pm</option>
+                </optgroup>
+            </select><br>
+            <br>
+            <hr>
+            <textarea name="comentarios" placeholder="Dejanos tus dudas y comentarios..."></textarea><br>
+            <br>
+            <label for="CV">Si es la primera vez que nos contactas, adjúntanos tu CV</label>
+            <input type="file" name="CV">
+        </fieldset>
+    </form>
+    <br>
+    <footer>
+        <button type="submit" name="validar">Validar Formulario</button>
+        <p> “Copyright 2024 - Suscríbete a nuestra Newsletter”</p>
+        <a href="https://www.sostenibilidad.com" target="_blank"><img src="/IMG/Sostenibilidad.jpg" alt="Logo"></a>
+    </footer>
+</body>
+</html>

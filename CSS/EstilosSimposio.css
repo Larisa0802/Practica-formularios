@@ -1,0 +1,23 @@
+caption{
+    font-weight: bold;
+}
+
+table{
+    border: 1px solid lightgray;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th, td{
+    border: 1px solid lightgray;
+    padding: 8px;
+}
+
+th{
+    background-color: green;
+    color: white;
+}
+
+.yellow{
+    background-color: rgb(255, 219, 156);
+}
